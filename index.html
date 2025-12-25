@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Landing page </title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h2 class="logo">Codexa </h2>
+            <ul class="navLinks">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#features">Featues</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+              <div class="menu-toggle" id="bars">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="hero">
+            <div class="container">
+                <h1>Smart Digital Solutions for<br> Growing Businesses</h1>
+                <p>We help businesses build fast, reliable, and user-friendly digital products that improve engagement and drive results.</p>
+                <button class="getStart" >Get Started</button>
+            </div>
+        </section>
+
+        <section id="features">
+            <h1>What we do</h1>
+            <div class="featuresBox">
+            <div class="box">
+                <i class="fa-solid fa-code"></i>
+                <h2>Web devlopment</h2>
+                <p>We create responsive and scalable websites designed to perform across all devices.</p>
+            </div>
+            <div class="box">
+                <i class="fa-solid fa-palette"></i>
+                <h2>UI/UX Design</h2>
+                <p>Clean and intuitive interfaces focused on delivering the best user experience.</p>
+            </div>
+            <div class="box">
+                <i class="fa-solid fa-bolt-lightning"></i>
+                <h2>Performance optimization</h2>
+                <p>Optimized code and assets to ensure fast load times and smooth interactions.</p>
+            </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h1>About our company</h1>
+            <div class="aboutBox">
+                <p>We are a technology-focused team committed to delivering modern digital solutions using industry best practices and emerging technologies.</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="contactBox">
+                <h1>Ready to grow your business</h1>
+                <p>Let's build something impactful together. Get in touch with us today to discuss your project.</p>
+            <div class="contactForm">
+                <input type="text" id="userName" placeholder="Your Name"> 
+                <input type="email" id="userEmail" placeholder="Your Email">
+                <textarea rows="5" id="userMessage" placeholder="Your Message"></textarea>
+            </div>
+            <p id="formMessage"></p>
+                <button class="contactUs">Send</button>
+            </div>
+            </section>
+                
+    </main>
+
+    <footer>
+        <p>© 2025 Codexa. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
